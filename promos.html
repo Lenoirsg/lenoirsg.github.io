@@ -100,7 +100,19 @@
       font-weight: bold;
       margin: 22px 0;
     }
-    .back:focus, .cta:focus, summary:focus { outline: 3px solid #fff; outline-offset: 4px; }
+    .poster { max-width: 480px; margin: 8px auto 0; }
+    .poster img { display: block; width: 100%; height: auto; }
+    .pdf {
+      display: block;
+      text-align: center;
+      color: #C4A35A;
+      font-size: 12px;
+      line-height: 1.4;
+      padding: 12px 8px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .back:focus, .cta:focus, .pdf:focus, summary:focus { outline: 3px solid #fff; outline-offset: 4px; }
     summary { cursor: pointer; font-size: 12px; color: #C4A35A; padding: 16px 0; }
     pre {
       white-space: pre-wrap;
@@ -147,8 +159,18 @@
     <div class="intro">Seasonal specials and a waterfront New Year’s Eve celebration.</div>
   </header>
 
+  <section class="section" aria-labelledby="christmas">
+    <div class="eyebrow">01 / CHRISTMAS SPECIALS</div>
+    <h2 id="christmas">14–27 December 2026</h2>
+    <div class="poster">
+      <img src="assets/promos/christmas-specials-2026.jpg" width="1080" height="1920" alt="Le Noir Christmas specials, 14 to 27 December 2026: Caviar Egg $39, Silver Fern Farms Beef Rossini $85, Christmas Snowball $22. Prices subject to 10% service charge and 9% GST.">
+      <a class="cta" href="https://book.bistrochat.com/le-noir" target="_blank" rel="noopener">Reserve your table<span class="sr-only"> Opens in a new tab.</span></a>
+      <a class="pdf" href="assets/promos/christmas-specials-2026.pdf" download>Download the menu (PDF)</a>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="current">
-    <div class="eyebrow">01 / CURRENT PROMOTIONS</div>
+    <div class="eyebrow">02 / CURRENT PROMOTIONS</div>
     <h2 id="current">This season at Le Noir</h2>
     <div class="grid">
       <article class="product">
@@ -158,7 +180,7 @@
   </section>
 
   <section class="section" aria-labelledby="nye">
-    <div class="eyebrow">02 / NEW YEAR’S EVE · 31 DECEMBER 2026</div>
+    <div class="eyebrow">03 / NEW YEAR’S EVE · 31 DECEMBER 2026</div>
     <h2 id="nye">Midnight in Gold</h2>
     <p>Welcome 2027 at Le Noir Marina Bay Sands.</p>
     <div class="nye-grid">
